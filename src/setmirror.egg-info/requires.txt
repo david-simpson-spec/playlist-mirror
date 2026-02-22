@@ -1,0 +1,6 @@
+spotipy
+mutagen
+rapidfuzz
+python-dotenv
+rich
+typer

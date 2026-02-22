@@ -1,0 +1,5 @@
+.env
+.cache-setmirror
+__pycache__/
+.venv/
+reports/

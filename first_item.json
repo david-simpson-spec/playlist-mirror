@@ -1,0 +1,91 @@
+{
+  "added_at": "2026-02-21T15:46:14Z",
+  "added_by": {
+    "external_urls": {
+      "spotify": "https://open.spotify.com/user/31rwmzkznjghje4wtyrxy2qv22bq"
+    },
+    "href": "https://api.spotify.com/v1/users/31rwmzkznjghje4wtyrxy2qv22bq",
+    "id": "31rwmzkznjghje4wtyrxy2qv22bq",
+    "type": "user",
+    "uri": "spotify:user:31rwmzkznjghje4wtyrxy2qv22bq"
+  },
+  "is_local": false,
+  "primary_color": null,
+  "item": {
+    "is_playable": true,
+    "explicit": true,
+    "type": "track",
+    "episode": false,
+    "track": true,
+    "album": {
+      "is_playable": true,
+      "type": "album",
+      "album_type": "album",
+      "href": "https://api.spotify.com/v1/albums/47BiFcV59TQi2s9SkBo2pb",
+      "id": "47BiFcV59TQi2s9SkBo2pb",
+      "images": [
+        {
+          "height": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273c08d5fa5c0f1a834acef5100",
+          "width": 640
+        },
+        {
+          "height": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02c08d5fa5c0f1a834acef5100",
+          "width": 300
+        },
+        {
+          "height": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851c08d5fa5c0f1a834acef5100",
+          "width": 64
+        }
+      ],
+      "name": "Recovery",
+      "release_date": "2010-06-18",
+      "release_date_precision": "day",
+      "uri": "spotify:album:47BiFcV59TQi2s9SkBo2pb",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+          },
+          "href": "https://api.spotify.com/v1/artists/7dGJo4pcD2V6oG8kP0tJRR",
+          "id": "7dGJo4pcD2V6oG8kP0tJRR",
+          "name": "Eminem",
+          "type": "artist",
+          "uri": "spotify:artist:7dGJo4pcD2V6oG8kP0tJRR"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/47BiFcV59TQi2s9SkBo2pb"
+      },
+      "total_tracks": 17
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7dGJo4pcD2V6oG8kP0tJRR"
+        },
+        "href": "https://api.spotify.com/v1/artists/7dGJo4pcD2V6oG8kP0tJRR",
+        "id": "7dGJo4pcD2V6oG8kP0tJRR",
+        "name": "Eminem",
+        "type": "artist",
+        "uri": "spotify:artist:7dGJo4pcD2V6oG8kP0tJRR"
+      }
+    ],
+    "disc_number": 1,
+    "track_number": 7,
+    "duration_ms": 248133,
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/7Ie9W94M7OjPoZVV216Xus"
+    },
+    "href": "https://api.spotify.com/v1/tracks/7Ie9W94M7OjPoZVV216Xus",
+    "id": "7Ie9W94M7OjPoZVV216Xus",
+    "name": "Not Afraid",
+    "uri": "spotify:track:7Ie9W94M7OjPoZVV216Xus",
+    "is_local": false
+  },
+  "video_thumbnail": {
+    "url": null
+  }
+}

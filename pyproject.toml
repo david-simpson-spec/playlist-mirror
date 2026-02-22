@@ -1,0 +1,31 @@
+[project]
+name = "setmirror"
+version = "0.1.0"
+description = "Mirror Spotify playlists into offline DJ-ready crates using user-owned audio files (metadata-only)."
+requires-python = ">=3.11"
+dependencies = [
+  "spotipy",
+  "mutagen",
+  "rapidfuzz",
+  "python-dotenv",
+  "rich",
+  "typer",
+]
+
+[project.scripts]
+setmirror = "setmirror.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

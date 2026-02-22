@@ -1,0 +1,2 @@
+[console_scripts]
+setmirror = setmirror.cli:main

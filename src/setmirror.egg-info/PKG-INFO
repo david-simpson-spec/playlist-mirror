@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: setmirror
+Version: 0.1.0
+Summary: Mirror Spotify playlists into offline DJ-ready crates using user-owned audio files (metadata-only).
+Requires-Python: >=3.11
+Requires-Dist: spotipy
+Requires-Dist: mutagen
+Requires-Dist: rapidfuzz
+Requires-Dist: python-dotenv
+Requires-Dist: rich
+Requires-Dist: typer

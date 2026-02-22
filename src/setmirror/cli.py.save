@@ -1,0 +1,79 @@
+from __future__ import annotations
+
+from dotenv import load_dotenv
+load_dotenv()
+
+import typer
+from rich import print
+from rich.table import Table
+
+from setmirror.adapters.spotify import fetch_playlist_tracks
+
+app = typer.Typer(no_args_is_help=True)
+
+
+@app.callback()
+def cli() -> None:
+    """SetMirror: Mirror Spotify playlists into offline DJ-ready crates (metadata-only)."""
+    pass
+
+
+@app.command()
+def hello() -> None:
+    """Sanity check command."""
+    print("[bold green]SetMirror is alive[/bold green] 🎚️")
+
+
+spotify_app = typer.Typer(no_args_is_help=True)
+app.add_typer(spotify_app, name="spotify")
+@spotify_app.command("whoami")
+def spotify_whoami() -> None:
+    """Show the Spotify account you authenticated as."""
+    import os
+    import spotipy
+    from spotipy.oauth2 import SpotifyOAuth
+    from rich import print
+
+    auth = SpotifyOAuth(
+        client_id=os.getenv("SPOTIPY_CLIENT_ID"),
+        client_secret=os.getenv("SPOTIPY_CLIENT_SECRET"),
+        redirect_uri=os.getenv("SPOTIPY_REDIRECT_URI"),
+        scope="user-read-private playlist-read-private playlist-read-collaborative",
+        open_browser=True,
+        cache_path=".cache-setmirror",
+    )
+    sp = spotipy.Spotify(auth_manager=auth)
+    me = sp.current_user()
+    print(f"[bold green]Logged in as:[/bold green] {me.get('display_name')} (id: {me.get('id')})")
+
+
+@spotify_app.command("fetch")
+def spotify_fetch(playlist: str = typer.Option(..., "--playlist", "-p")) -> None:
+    """Fetch tracks from a Spotify playlist (public playlists supported)."""
+    tracks = fetch_playlist_tracks(playlist)
+
+    table = Table(title=f"Spotify playlist tracks ({len(tracks)})")
+    table.add_column("#", justify="right")
+    table.add_column("Artist")
+    table.add_column("Title")
+    table.add_column("Album")
+    table.add_column("Duration (s)", justify="right")
+
+    for i, t in enumerate(tracks, start=1):
+        table.add_row(
+            str(i),
+            t.artist,
+            t.title,
+            t.album or "",
+            str(round(t.duration_ms / 1000)),
+        )
+
+    print(table)
+
+
+def main() -> None:
+    app()
+
+
+if __name__ == "__main__":
+    main()

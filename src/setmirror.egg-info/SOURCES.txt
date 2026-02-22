@@ -1,0 +1,15 @@
+pyproject.toml
+src/setmirror/__init__.py
+src/setmirror/cli.py
+src/setmirror.egg-info/PKG-INFO
+src/setmirror.egg-info/SOURCES.txt
+src/setmirror.egg-info/dependency_links.txt
+src/setmirror.egg-info/entry_points.txt
+src/setmirror.egg-info/requires.txt
+src/setmirror.egg-info/top_level.txt
+src/setmirror/adapters/__init__.py
+src/setmirror/adapters/library.py
+src/setmirror/adapters/sources.py
+src/setmirror/adapters/spotify.py
+src/setmirror/core/__init__.py
+src/setmirror/io/__init__.py
